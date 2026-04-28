@@ -1,0 +1,9 @@
+.DS_Store
+.codex
+.dist_test/
+__pycache__/
+*.py[cod]
+
+# Local datasets and generated evaluation artifacts
+data/
+test/
